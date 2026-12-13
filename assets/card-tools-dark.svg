@@ -17,7 +17,7 @@
   <text x="425" y="42" fill="#64748B" font-family="-apple-system, sans-serif" font-size="16" font-weight="600">↗</text>
 
   <!-- Description -->
-  <text x="24" y="92" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Anti-Canvas fingerprinting browser extension paired with an</text>
+  <text x="24" y="92" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">Canvas visibility &amp; focus tracking shield paired with an</text>
   <text x="24" y="112" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5">automated Calgary Apple Store stock watcher with ntfy alerts.</text>
 
   <!-- Footer Pills -->
